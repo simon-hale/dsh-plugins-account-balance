@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek account balance",
+    "description": "Adds a clickable DeepSeek balance card to the right of the composer statistics. It checks your balance on load, refreshes automatically after every completed turn, and opens details with your total, topped-up and granted balances plus API availability. Refresh manually any time. It uses DSH's configured DEEPSEEK_API_KEY and never exposes the key to the browser."
+  }
+}
