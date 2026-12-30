@@ -914,13 +914,14 @@ body[data-ds-dark-theme] .dsh-ab-breakdown {
       h('circle', { cx: 8, cy: 11.25, r: 0.65, fill: 'currentColor', stroke: 'none' }))
     }
 
-    /** Highest turn number whose durable `turn/end` is present in the loaded Chat snapshot. */
+    /** Highest turn number whose durable `turn/end` is present in the loaded Chat timeline. */
     function latestEndedTurn(snapshot) {
-      const turnEnds = snapshot?.legacy?.turnEnds
-      if (turnEnds === undefined) return 0
+      const turns = snapshot?.timeline?.turns
+      if (turns === undefined) return 0
       let latest = 0
-      for (const turn of turnEnds.keys()) {
-        if (turn > latest) latest = turn
+      for (const [number, turn] of turns) {
+        if (turn?.end === undefined) continue
+        if (number > latest) latest = number
       }
       return latest
     }

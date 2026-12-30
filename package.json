@@ -1,11 +1,11 @@
 {
   "name": "@local/dsh-account-balance",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "A clickable DeepSeek balance card in the composer stats dock, refreshed after each completed turn.",
   "type": "module",
   "engines": {
-    "dsh": "^0.3.0-rc.4"
+    "dsh": "^0.4.0-rc.2"
   },
   "exports": {
     ".": "./index.js",

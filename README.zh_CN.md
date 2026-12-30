@@ -8,7 +8,7 @@
 
 ## 安装
 
-需要 DeepSeek Harness（DSH）0.3.x（使用 0.3.0-rc.4 开发并验证），并已在 **设置 → 模型** 中配置好 DeepSeek API Key。
+需要 DeepSeek Harness（DSH）`^0.4.0-rc.2`（已在 0.4.0-rc.2 验证），并已在 **设置 → 模型** 中配置好 DeepSeek API Key。
 
 1. 克隆本仓库，或下载 ZIP 并解压到一个固定目录。
 2. 打开 DSH 的 **插件** 页面，点击 **添加插件**。

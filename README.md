@@ -8,7 +8,7 @@ A clickable DeepSeek balance card at the right end of the composer stats bar. Th
 
 ## Installation
 
-Requires DeepSeek Harness (DSH) 0.3.x (developed and tested with 0.3.0-rc.4) and a DeepSeek API key already configured in **Settings → Models**.
+Requires DeepSeek Harness (DSH) `^0.4.0-rc.2` (tested with 0.4.0-rc.2) and a DeepSeek API key already configured in **Settings → Models**.
 
 1. Clone this repository, or download the ZIP and extract it to a permanent folder.
 2. In DSH, open **Plugins** and click **Add plugin**.
